@@ -1,25 +1,41 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
+function Profile1() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <img
+      src="https://i.redd.it/wqiml59f50ob1.jpg"
+      alt="Elysia"
+    />
   );
 }
 
-export default App;
+function Profile2() {
+  return (
+    <img
+      src="https://i.redd.it/rw4ro3zchjpd1.jpeg"
+      alt="Elysia"
+    />
+  );
+}
+
+function Paragraph1() {
+  return (
+    <p>Yep, this elf is looking for u with a smug face.</p>
+  )
+}
+
+function Paragraph2() {
+  return (
+    <p>She is beautiful, isn't she?.</p>
+  )
+}
+
+export default function Gallery() {
+  return (
+    <section>
+      <h1>MISS PINK ELF!!</h1>
+      <Profile1 />
+      <Paragraph1 />
+      <Profile2 />
+      <Paragraph2 />
+    </section>
+  );
+}
